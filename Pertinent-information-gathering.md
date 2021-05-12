@@ -4,7 +4,7 @@ A science and automata museum interested in exhibiting interactive and decorativ
 # Introduction
 The decoration is a creation of mind according to your way of likes, dislikes, and style. Everyone wants a good life with no stress, but it is hard to make such a way of life. Yes, but one thing is possible, to live with less tension.
 
-# Reference links
+# Reference links for existing decorative working models:
 1)https://youtu.be/7W3wgwUfjZA
 
 2)https://youtu.be/PHzZjUK9BuQ
