@@ -1,4 +1,4 @@
-# TEAM DETAILS
+# Team details
 
 |SI NO|STUDENT NAME|USN|ROLL NO.|
 |-----|------------|---|---------|
