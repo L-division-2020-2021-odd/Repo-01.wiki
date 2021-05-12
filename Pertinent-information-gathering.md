@@ -5,6 +5,14 @@ A science and automata museum interested in exhibiting interactive and decorativ
 The decoration is a creation of mind according to your way of likes, dislikes, and style. Everyone wants a good life with no stress, but it is hard to make such a way of life. Yes, but one thing is possible, to live with less tension.
 
 # Reference links
-1) https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DDtnYpSRSnew&psig=AOvVaw0CwZTjVtw_DoPdJDVxkJjR&ust=1620912653065000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOjbraigxPACFQAAAAAdAAAAABAD
+1) https://youtu.be/7W3wgwUfjZA
 
-2) https://youtu.be/-z5GUI90FuM
+2)https://youtu.be/PHzZjUK9BuQ
+
+3) https://youtu.be/-z5GUI90FuM
+
+4)https://youtu.be/fUl4PJ-Ca2o
+
+5)https://youtu.be/eTa0zdr1f8I
+
+6)https://youtu.be/4XXPtbIbs18
