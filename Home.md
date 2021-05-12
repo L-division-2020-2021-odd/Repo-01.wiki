@@ -6,4 +6,4 @@
 |1|Vinayak Sidramayyanmath|01FE20BCS150|1210|
 |2|Sahana S Kashigar|01FE20BEC032|1255|
 |3|Sagar Karaveerappanavar|01FE20BEC206|1245|
-|4|Shashank B Golasngi|01FE20BEC126|1235|
+|4|Shashank B Golasangi|01FE20BEC126|1235|
