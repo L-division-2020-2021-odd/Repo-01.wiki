@@ -5,7 +5,7 @@ A science and automata museum interested in exhibiting interactive and decorativ
 The decoration is a creation of mind according to your way of likes, dislikes and style. Everyone wants a good life with no stress, but it is hard to make such a way of life. Yes, but one thing is possible, to live with less tension. The main function of decorative is to embellish something other than itself. The purpose of modern museums is to collect, preserve, interpret, and display objects of artistic, cultural, or scientific significance for the education of the public. From a visitor or community perspective, the purpose can also depend on one's point of view. The automata interactive models in the museum will amuse visitors of that place.
 
 
-## Some of the existing decorative  models are:
+# Some of the existing decorative  models are:
 
 ## 1.Spooky Candy Box:
 
