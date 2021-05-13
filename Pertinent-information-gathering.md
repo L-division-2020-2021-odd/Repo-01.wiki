@@ -107,9 +107,9 @@ Components required:
 |1| Arduino Mega 2560|
 |2|Bluetooth Low Energy (BLE) Module (Generic)
 
-# About this Project
+# About this Project and it's Working
 
-![](https://youtu.be/Gx42yA8_158)
+(https://youtu.be/Gx42yA8_158)
 
 References
 |SI NO| Project Name | Links|
