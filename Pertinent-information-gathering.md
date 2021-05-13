@@ -7,7 +7,7 @@ The decoration is a creation of mind according to your way of likes, dislikes an
 
 ## Some of the existing decorative  models are:
 
-1. Spooky Candy Box:
+1.**Spooky Candy Box:** 
 
 
 __![](https://hackster.imgix.net/uploads/attachments/626983/halloween-lantern-and-lights_9fsqm5QUuI.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)__
@@ -33,7 +33,51 @@ __![](https://hackster.imgix.net/uploads/attachments/626983/halloween-lantern-an
 ## Connections:
 ![](https://hackster.imgix.net/uploads/attachments/620075/spook_bowl_boltduino_bb_pMtQ2cotyR.png?auto=compress%2Cformat&w=680&h=510&fit=max)
 
-https://hackster.imgix.net/uploads/attachments/620073/spook_bowl_arduino_bb_nRRQgmnGEI.png?auto=compress%2Cformat&w=680&h=510&fit=max
+
+2. **Addressable Milk Bottles (LED Lighting + Arduino)**
+
+![](https://content.instructables.com/ORIG/F6S/BBRO/FT7PM9FQ/F6SBBROFT7PM9FQ.jpg?auto=webp&frame=1&width=933&height=1024&fit=bounds&md=1f4e727ee7a165e3de32999b0159ec81)
+
+## Materials needed
+|SI NO| Components |
+|-----|-------------|
+|1|PE milk bottles|
+|2|Sheet of 3mm clear acrylic|
+|3|2 core electrical cable (or speaker wire will do - it can be fairly light duty since it will only take about 12v and very little current, depending on how you design your circuit).|
+|4|LEDs|
+|5|Resistors|
+|6|Solder|
+|7|Heat shrink tubing|
+|8|An old transformer (wall wart to Americans), plus socket+plug to go with it.|
+|9|Braided copper wire|
+|10|Solid core bell wire|
+|11|Zip ties|
+
+## Connections
+
+
+
+## Tools Required
+
+|SI NO| Tools|
+|-----|-----------------|
+|1|Drill|
+|2|Hole cutter (matched to the width of your milk bottle caps|
+|3|Assorted tiny drill bits|
+|4|Junior hacksaw (depending on what you use as a housing)|
+|5|Screwdrivers|
+|6|Wire strippers|
+|7|Side cutters/Wire clippers|
+|8|Soldering iron|
+|9|Multimeter|
+|10|Third hand (vital for soldering components together)|
+|11|Desoldering wick (if you salvage any components from other devices)|
+|12|Crocodile clip leads (for testing/prototyping)|
+
+##Final Model Video
+
+![](https://youtu.be/rGscXF1HxoQ)
+
 
 
 # Reference links for existing decorative working models:
