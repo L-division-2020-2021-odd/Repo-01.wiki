@@ -115,7 +115,7 @@ References
 |SI NO| Project Name | Links|
 |-----|--------------|-------|
 |1|Spooky Candy Box|https://create.arduino.cc/projecthub/shoeb-ahmed/spooky-candy-box-0834b1?ref=search&ref_id=Decorative&offset=4|
-|2|Addressable Milk Bottles (LED Lighting + |www.instructables.com/Milk-Bottle-LED-Lights-Arduino-Controlled/ino)|
+|2|Addressable Milk Bottles (LED Lighting + Arduino |www.instructables.com/Milk-Bottle-LED-Lights-Arduino-Controlled/ino)|
 |3| Smart Garage Model|https://create.arduino.cc/projecthub/gabbapeople/smart-garage-model-by-blynk-and-xod-7f7645?ref=platform&ref_id=424_trending__beginner_&offset=56|
 
 
